@@ -11,43 +11,76 @@
     </style>
 </head>
 <body>
-    <header id="cabecalho">
-        <div class="logo">
-            <img src="imagens/logo-studio-ghibli.png" alt="Studio Ghibli">
-        </div>
-        <nav id="menu">
-        <ul>
-            <li>
-                <a href="index.html"> Início</a>
-            </li>
-            <li>
-                <a href="filmes.html">Filmes</a>
-            </li>
-            <li>
-                <a href="curiosidades.html">Curiosidades</a>
-            </li>
-            <li>
-                <a href="loja.html">Loja</a>
-            </li>
-            <li>
-                <a href="login.html">Login</a>
-            </li>
-        </ul>
-        </nav>
-    </header>
-    <main>
+    <div class="topo-curiosidades">
+        <header id="cabecalho">
+            <div class="logo">
+                <img src="imagens/logo-ghibli.gif" alt="Studio Ghibli">
+            </div>
+            <nav id="menu">
+                <ul>
+                    <li><a href="index.html"> Início</a></li>
+                    <li><a href="filmes.html">Filmes</a></li>
+                    <li><a href="curiosidades.html">Curiosidades</a></li>
+                    <li><a href="loja.html">Loja</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </header>
+        <h1 class="titulo-curiosidades">Curiosidades</h1>
+    </div>
+    
+    <main class="curiosidades">
         <h1>Curiosidades sobre o Studio Ghibli</h1>
-        <h2>Uma cena de A Viagem de Chihiro aconteceu de verdade!</h2>
-        <p>A cena em que Chihiro ajuda a limpar um espírito coberto de sujeira foi inspirada em uma experiência real de Hayao Miyazaki. Ele participou da limpeza de um rio e ajudou a retirar uma bicicleta que estava presa na água.</p>
-        <h2>A cidade de Ponyo existe de verdade!</h2>
-        <p>A vila litorânea do filme foi inspirada em Tomonoura, uma cidade costeira japonesa que Miyazaki visitou em 2005. Ele ficou tão encantado com o lugar que decidiu utilizá-lo como referência para o cenário da animação.</p>
-        <h2>Um personagem de Ponyo foi inspirado no filho de Miyazaki!</h2>
-        <p>Sosuke, o menino que conhece Ponyo, foi inspirado em Goro Miyazaki, filho de Hayao Miyazaki, quando ele tinha aproximadamente cinco anos.</p>
-        <h2>Uma cena de A Viagem de Chihiro foi inspirada em Dragon Ball!</h2>
-        <p>Na cena em que Yubaba enfrenta o Sem Rosto, Miyazaki escreveu uma observação no storyboard indicando que o movimento deveria ser no estilo de Dragon Ball. Uma referência inesperada dentro de um filme do Ghibli!</p>
-        <h2>O Studio Ghibli tem um museu dedicado às suas animações!</h2>
-        <p>O Museu Ghibli foi inaugurado em 2001, na cidade de Mitaka, no Japão. O espaço apresenta exposições sobre animação, ambientes temáticos e curtas-metragens exclusivos que não são exibidos nos cinemas.</p>
+        <div class="curiosidade">
+            <div class="texto">
+                <h2>Uma cena de A Viagem de Chihiro aconteceu de verdade!</h2>
+                <p>
+                    A cena em que Chihiro ajuda a limpar um espírito coberto de sujeira foi inspirada em uma experiência real de Hayao Miyazaki. Ele participou da limpeza de um rio e ajudou a retirar uma bicicleta que estava presa na água.
+                </p>
+            </div>
+            <img src="imagens/curiosidades/1.gif">
+        </div>
+        <div class="curiosidade inverter">
+            <img src="imagens/curiosidades/2.png" alt="Cenário do filme Ponyo">
+            <div class="texto">
+                <h2>A cidade de Ponyo existe de verdade!</h2>
+                    <p>
+                        A vila litorânea do filme foi inspirada em Tomonoura, uma cidade costeira japonesa que Miyazaki visitou em 2005. Ele ficou tão encantado com o lugar que decidiu utilizá-lo como referência para o cenário da animação.
+                    </p>
+            </div>
+        </div>
+        <div class="curiosidade">
+            <div class="texto">
+                <h2>Um personagem de Ponyo foi inspirado no filho de Miyazaki!</h2>
+                <p>
+                    Sosuke, o menino que conhece Ponyo, foi inspirado em Goro Miyazaki, filho de Hayao Miyazaki, quando ele tinha aproximadamente cinco anos.
+                </p>
+            </div>
+            <img src="imagens/curiosidades/3.webp" alt="Sosuke do filme Ponyo">
+        </div>
+        <div class="curiosidade inverter">
+            <img src="imagens/curiosidades/4.jpg" alt="Referência a Dragon Ball">
+            <div class="texto">
+                <h2>Uma cena de A Viagem de Chihiro foi inspirada em Dragon Ball!</h2>
+                <p>
+                    Na cena em que Yubaba enfrenta o Sem Rosto, Miyazaki escreveu uma observação no storyboard indicando que o movimento deveria ser no estilo de Dragon Ball. Uma referência inesperada dentro de um filme do Ghibli!
+                </p>
+            </div>
+        </div>
+        <div class="curiosidade">
+            <div class="texto">
+                <h2>O Studio Ghibli tem um museu dedicado às suas animações!</h2>
+                <p>
+                    O Museu Ghibli foi inaugurado em 2001, na cidade de Mitaka, no Japão. O espaço apresenta exposições sobre animação, ambientes temáticos e curtas-metragens exclusivos que não são exibidos nos cinemas.
+                </p>
+            </div>
+            <video controls poster="imagens/curiosidades/capa.jpg">
+                <source src="imagens/curiosidades/video.mp4" type="video/mp4">
+                Seu navegador não suporta a reprodução de vídeos.
+            </video>
+        </div>
     </main>
+
     <footer>
 
     </footer>

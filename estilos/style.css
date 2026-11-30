@@ -6,7 +6,15 @@
 }
 
 body{
-  background: linear-gradient(to bottom, #0885d3, #D9F2F8);
+  background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: "Nunito", sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 .body-inicio{
@@ -22,9 +30,10 @@ body{
 header#cabecalho {
     width: 98%;
     min-height: 50px;
+
     margin: 10px auto;
 
-    background-color: #096ba6; 
+    background-color: #096aa6c7; 
 
     display: flex;
     align-items: center;
@@ -105,6 +114,36 @@ img.carvao{
 }
 
 /* FILMES */
+
+.topo-filmes {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    background: none;
+}
+
+.topo-filmes::before {
+    content: "";
+    position: absolute;
+    top: -30px;
+    left: 0;
+    width: 100%;
+    height: calc(100% + 30px);
+    background-image: url("../imagens/fundo-filmes.jpg");
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.titulo-filmes {
+    text-align: center;
+    font-family: "Fredoka", sans-serif;
+    font-size: 55px;
+    color: white;
+    text-shadow: 2px 2px 5px #000;
+    margin-top: 100px;
+}
+
 .caixa-poster {
     padding: 20px;
     border-radius: 18px;
@@ -133,6 +172,202 @@ div.poster > img {
     font-size: 20px;
     font-weight: 500;
 }
+
+/* CURIOSIDADES */
+
+.topo-curiosidades {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    background: none;
+}
+
+.topo-curiosidades::before {
+    content: "";
+    position: absolute;
+    top: -30px;
+    left: 0;
+    width: 100%;
+    height: calc(100% + 30px);
+    background-image: url("../imagens/fundo-curiosidades.jpg");
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.titulo-curiosidades {
+    text-align: center;
+    font-family: "Fredoka", sans-serif;
+    font-size: 55px;
+    color: white;
+    text-shadow: 2px 2px 5px #000;
+    margin-top: 100px;
+}
+
+.curiosidades {
+    width: 90%;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: rgba(255, 255, 255, 0.90);
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+.curiosidades h1 {
+    text-align: center;
+    font-family: "Fredoka", sans-serif;
+    font-size: 36px;
+    color: #176B91;
+    margin-bottom: 45px;
+}
+
+.curiosidade {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+
+.curiosidade .texto {
+    flex: 1;
+}
+
+.curiosidade .texto h2 {
+    font-family: "Fredoka", sans-serif;
+    font-size: 24px;
+    color: #176B91;
+    margin-bottom: 15px;
+}
+
+.curiosidade .texto p {
+    font-family: "Nunito", sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #176B91;
+    text-align: justify;
+    text-indent: 30px;
+    margin: 0;
+}
+
+.curiosidade img,
+.curiosidade video {
+    width: 40%;
+    height: 250px;
+    border-radius: 15px;
+}
+
+.curiosidade img {
+    object-fit: cover;
+}
+
+.curiosidade video {
+    object-fit: contain;
+    background-color: #000;
+}
+
+.curiosidade:last-child {
+    margin-bottom: 0;
+}
+
+/* LOJA*/
+
+.topo-loja {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    background: none;
+}
+
+.topo-loja::before {
+    content: "";
+    position: absolute;
+    top: -30px;
+    left: 0;
+    width: 100%;
+    height: calc(100% + 30px);
+    background-image: url("../imagens/fundo-curiosidades.jpg");
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.titulo-loja {
+    text-align: center;
+    font-family: "Fredoka", sans-serif;
+    font-size: 55px;
+    color: white;
+    text-shadow: 2px 2px 5px #000;
+    margin-top: 100px;
+}
+
+.loja {
+    width: 90%;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: rgba(255, 255, 255, 0.90);
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+.loja h1 {
+    text-align: center;
+    font-family: "Fredoka", sans-serif;
+    font-size: 36px;
+    color: #176B91;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    text-align: center;
+    font-family: "Nunito", sans-serif;
+    font-size: 17px;
+    color: #176B91;
+    margin-bottom: 35px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.produto {
+    background-color: #FFF3D9;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+}
+
+.produto img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.produto h2 {
+    font-family: "Fredoka", sans-serif;
+    font-size: 20px;
+    color: #176B91;
+    margin: 12px 0 5px;
+}
+
+.produto p {
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #527A65;
+    margin: 0;
+}
+
 
 /* LOGIN */
 
@@ -266,12 +501,102 @@ div.poster > img {
     text-align: center;
 }
 
-.cadastro a {
+/* CADASTRO */
+
+.cadastro {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.titulo-cadastro {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.titulo-cadastro h1 {
+    font-family: "Fredoka", sans-serif;
+    font-size: 38px;
+    color: #073B59;
+    margin-bottom: 20px;
+}
+
+.caixa-cadastro {
+    width: 450px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.90);
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo label {
+    font-family: "Nunito", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: #176B91;
+    margin-bottom: 6px;
+}
+
+.campo input {
+    padding: 12px;
+    border: 1px solid #A8DDEC;
+    border-radius: 10px;
+    font-family: "Nunito", sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.campo input:focus {
+    border-color: #2CA9D5;
+}
+
+.termos {
+    font-family: "Nunito", sans-serif;
+    font-size: 14px;
+    color: #527A65;
+    margin: 15px 0;
+}
+
+.caixa-cadastro button {
+    width: 100%;
+    padding: 13px;
+    background-color: #176B91;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-family: "Fredoka", sans-serif;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.caixa-cadastro button:hover {
+    background-color: #2CA9D5;
+}
+
+.caixa-cadastro .login-link {
+    margin-top: 22px;
+    margin-bottom: 0;
+    font-family: "Nunito", sans-serif;
+    font-size: 14px;
+    color: #527A65;
+    text-align: center;
+}
+
+.caixa-cadastro .login-link a {
     color: #176B91;
     font-weight: bold;
     text-decoration: none;
 }
 
-.cadastro a:hover {
+.caixa-cadastro .login-link a:hover {
     text-decoration: underline;
 }
