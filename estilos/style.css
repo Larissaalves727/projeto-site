@@ -40,6 +40,8 @@ body.body-inicio.escuro {
     background-image: url("../imagens/fundo-inicio-escuro.jpg");
 }
 
+/* MENU */
+
 header#cabecalho {
     width: 98%;
     min-height: 50px;
@@ -201,7 +203,7 @@ div.poster > img {
     font-weight: 500;
 }
 
-/*MODO ESCURO FILME */
+/*FILME MODO ESCURO */
 
 .escuro .topo-filmes::before {
     background-image: url("../imagens/fundo-filmes-escuro1.png");
