@@ -4,6 +4,15 @@
   margin: 0;
   padding: 0;
 }
+body.escuro {
+  background-color: 	#252747;
+  
+}
+
+body.escuro > div > header#cabecalho {
+    background-color: 	#151629; 
+
+}
 
 body{
   background-color: #ffffff;
@@ -27,6 +36,9 @@ body{
     min-height: 100vh;
 }
 
+body.body-inicio.escuro {
+    background-image: url("../imagens/fundo-inicio-escuro.jpg");
+}
 
 header#cabecalho {
     width: 98%;
@@ -113,6 +125,22 @@ img.carvao{
     text-indent: 30px;
 }
 
+/*INICIO MODO ESCURO */
+
+
+.escuro .sobre h1 {
+    color: #ffffff;
+}
+
+.escuro .texto-sobre {
+    background-color: #151629;
+}
+
+.escuro .texto-sobre p {
+    color: #ffffff;
+}
+
+
 /* FILMES */
 
 .topo-filmes {
@@ -152,8 +180,8 @@ img.carvao{
     gap: 25px;
 }
 
-.poster {
-    background-color: #ffffffe6;
+div.poster{
+    background-color: white;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.247);
     padding: 15px;
     border-radius: 12px;
@@ -171,6 +199,23 @@ div.poster > img {
     color: #073B59;
     font-size: 20px;
     font-weight: 500;
+}
+
+/*MODO ESCURO FILME */
+
+.escuro .topo-filmes::before {
+    background-image: url("../imagens/fundo-filmes-escuro1.png");
+}
+
+
+body.escuro > main > div.caixa-poster > div.poster{
+  background-color: #151629;
+  
+}
+
+body.escuro > main > div.caixa-poster > div.poster > p {
+  color: white;
+  
 }
 
 /* CURIOSIDADES */
@@ -270,6 +315,28 @@ div.poster > img {
     margin-bottom: 0;
 }
 
+/* CURIOSIDADE MODO ESCURO */
+
+.escuro .topo-curiosidades::before {
+    background-image: url("../imagens/fundo-sobre-escuro.jpg");
+}
+
+body.escuro > main.curiosidades {
+    background-color: #151629;
+}
+
+body.escuro > main.curiosidades > h1 {
+    color: white;
+}
+
+body.escuro > main.curiosidades > .curiosidade .texto h2 {
+    color: white;
+}
+
+body.escuro > main.curiosidades > .curiosidade .texto p {
+    color: #ffffff;
+}
+
 /* LOJA*/
 
 .topo-loja {
@@ -287,7 +354,7 @@ div.poster > img {
     width: 100%;
     height: calc(100% + 30px);
     background-image: url("../imagens/fundo-loja.jpg");
-     background-size: 80% auto;
+     background-size: cover;
     background-position: center;
     z-index: -1;
 }
@@ -366,6 +433,25 @@ div.poster > img {
     font-weight: bold;
     color: #000000;
     margin: 0;
+}
+
+/* LOJA MODO ESCURO */
+
+.escuro .topo-loja::before {
+    background-image: url("../imagens/fundo-loja-escuro.jpg");
+    background-size: 100% auto;
+}
+
+.escuro  .produtos  .produto {
+  background-color: #151629;
+}
+
+.escuro  .produtos  .produto h2{
+    color: white;
+}
+
+.escuro  .produtos  .produto p{
+    color: white;
 }
 
 
@@ -496,6 +582,58 @@ div.poster > img {
     text-align: center;
 }
 
+/* LOGIN MODO ESCURO */
+
+body.escuro #cabecalho {
+    background-color: 	#151629; 
+
+}
+
+.escuro .titulo-login h1 {
+    color: #ffffff;
+}
+
+.escuro .titulo-login h2 {
+    color: #ffffff;
+}
+
+
+.escuro .caixa-login {
+    background-color: #151629;
+
+}
+
+.escuro .campo label {
+    color: #ffffff;
+}
+
+
+.escuro .opcoes label {
+    color: #ffffff;
+}
+
+.escuro .opcoes a {
+    color: #ffffff;
+}
+
+.escuro .caixa-login button {
+    background-color: #252747;
+    color: white;
+}
+
+.escuro .caixa-login button:hover {
+    background-color: 	#414B75;
+}
+
+
+.escuro .caixa-login .cadastro {
+    color: #ffffff;
+}
+
+.escuro .caixa-login .cadastro a {
+    color: #ffffff;
+}
+
 /* CADASTRO */
 
 .cadastro {
@@ -539,7 +677,7 @@ div.poster > img {
     margin-bottom: 6px;
 }
 
-.campo input {
+.escuro .campo input {
     padding: 12px;
     border: 1px solid #A8DDEC;
     border-radius: 10px;
@@ -547,11 +685,11 @@ div.poster > img {
     outline: none;
 }
 
-.campo input:focus {
+.escuro .campo input:focus {
     border-color: #2CA9D5;
 }
 
-.termos {
+.escuro .termos {
     font-size: 14px;
     color: #527A65;
     margin: 15px 0;
@@ -591,3 +729,41 @@ div.poster > img {
 .caixa-cadastro .login-link a:hover {
     text-decoration: underline;
 }
+
+/* CADASTRO MODO ESCURO */
+
+.escuro .titulo-cadastro h1 {
+    color: #ffffff;
+}
+
+.escuro .caixa-cadastro {
+    background-color: #151629;
+}
+
+.escuro .campo label {
+    color: #fafafa;
+}
+
+.escuro .termos {
+    color: #ffffff;
+}
+
+.escuro .caixa-cadastro button {
+    background-color: #252747;
+    color: white;
+}
+
+.escuro .caixa-cadastro button:hover {
+    background-color: #414B75;
+}
+
+.escuro .caixa-cadastro .login-link {
+    color: #ffffff;
+}
+
+.escuro .caixa-cadastro .login-link a {
+    color: #ffffff;
+}
+
+
+
