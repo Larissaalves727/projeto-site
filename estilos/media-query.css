@@ -1,0 +1,184 @@
+@charset "UTF-8";
+
+/* TABLETS */
+@media screen and (max-width: 900px) {
+
+    /* MENU */
+    header#cabecalho {
+        width: 96%;
+        padding: 15px 20px;
+    }
+
+    nav#menu > ul {
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    nav#menu > ul > li > a {
+        padding: 10px 12px;
+        font-size: 16px;
+    }
+
+    /* INÍCIO */
+    .sobre {
+        width: 75%;
+        margin: 50px auto;
+    }
+
+    /* FILMES */
+    .caixa-poster {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* CURIOSIDADES */
+    .curiosidades {
+        width: 95%;
+        padding: 25px;
+    }
+
+    .curiosidade {
+        gap: 20px;
+    }
+
+    .curiosidade img,
+    .curiosidade video {
+        width: 40%;
+    }
+
+    /* LOJA */
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* CELULARES */
+@media screen and (max-width: 600px) {
+
+    /* MENU */
+    header#cabecalho {
+        width: 95%;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    div.logo > img {
+        width: 65px;
+    }
+
+    nav#menu > ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    nav#menu > ul > li > a {
+        padding: 9px 12px;
+        font-size: 14px;
+    }
+
+    /* INÍCIO */
+    .sobre {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .sobre h1 {
+        font-size: 32px;
+    }
+
+    .texto-sobre {
+        padding: 18px;
+    }
+
+    .texto-sobre p {
+        font-size: 15px;
+    }
+
+    /* TÍTULOS DAS PÁGINAS */
+    .titulo-filmes,
+    .titulo-curiosidades,
+    .titulo-loja {
+        font-size: 38px;
+        margin-top: 70px;
+    }
+
+    .topo-filmes,
+    .topo-curiosidades,
+    .topo-loja {
+        height: 350px;
+    }
+
+    /* FILMES */
+    .caixa-poster {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    div.poster > img {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* CURIOSIDADES */
+    .curiosidades {
+        width: 94%;
+        padding: 18px;
+    }
+
+    .curiosidades h1 {
+        font-size: 27px;
+    }
+
+    .curiosidade {
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 35px;
+    }
+
+    .curiosidade .texto h2 {
+        font-size: 21px;
+    }
+
+    .curiosidade .texto p {
+        font-size: 15px;
+    }
+
+    .curiosidade img,
+    .curiosidade video {
+        width: 100%;
+        height: 220px;
+    }
+
+    /* LOJA */
+    .loja {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    /* LOGIN */
+    .login {
+        padding: 25px 15px;
+    }
+
+    .caixa-login {
+        width: 100%;
+        max-width: 380px;
+        padding: 25px;
+    }
+
+    /* CADASTRO */
+    .caixa-cadastro {
+        width: 100%;
+        max-width: 450px;
+        padding: 20px;
+    }
+
+    .titulo-cadastro h1 {
+        font-size: 30px;
+    }
+}
