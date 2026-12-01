@@ -1,56 +1,3 @@
-@charset "UTF-8";
-
-/* TABLETS */
-@media screen and (max-width: 900px) {
-
-    /* MENU */
-    header#cabecalho {
-        width: 96%;
-        padding: 15px 20px;
-    }
-
-    nav#menu > ul {
-        gap: 5px;
-        flex-wrap: wrap;
-    }
-
-    nav#menu > ul > li > a {
-        padding: 10px 12px;
-        font-size: 16px;
-    }
-
-    /* INÍCIO */
-    .sobre {
-        width: 75%;
-        margin: 50px auto;
-    }
-
-    /* FILMES */
-    .caixa-poster {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    /* CURIOSIDADES */
-    .curiosidades {
-        width: 95%;
-        padding: 25px;
-    }
-
-    .curiosidade {
-        gap: 20px;
-    }
-
-    .curiosidade img,
-    .curiosidade video {
-        width: 40%;
-    }
-
-    /* LOJA */
-    .produtos {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
 /* CELULARES */
 @media screen and (max-width: 600px) {
 
@@ -58,33 +5,38 @@
     header#cabecalho {
         width: 95%;
         flex-direction: column;
-        gap: 15px;
-        padding: 15px;
+        gap: 10px;
+        padding: 12px;
     }
 
     div.logo > img {
-        width: 65px;
+        width: 60px;
+    }
+
+    nav#menu {
+        width: 100%;
     }
 
     nav#menu > ul {
         justify-content: center;
         flex-wrap: wrap;
-        gap: 5px;
+        gap: 3px;
     }
 
     nav#menu > ul > li > a {
-        padding: 9px 12px;
+        padding: 8px 10px;
         font-size: 14px;
     }
 
     /* INÍCIO */
     .sobre {
-        width: 90%;
-        margin: 40px auto;
+        width: 92%;
+        margin: 35px auto;
     }
 
     .sobre h1 {
-        font-size: 32px;
+        font-size: 30px;
+        margin-bottom: 18px;
     }
 
     .texto-sobre {
@@ -93,41 +45,56 @@
 
     .texto-sobre p {
         font-size: 15px;
+        line-height: 1.6;
+        text-indent: 15px;
     }
 
-    /* TÍTULOS DAS PÁGINAS */
-    .titulo-filmes,
-    .titulo-curiosidades,
-    .titulo-loja {
-        font-size: 38px;
-        margin-top: 70px;
-    }
-
+    /* TOPO DAS PÁGINAS */
     .topo-filmes,
     .topo-curiosidades,
     .topo-loja {
-        height: 350px;
+        height: 300px;
+    }
+
+    .titulo-filmes,
+    .titulo-curiosidades,
+    .titulo-loja {
+        font-size: 36px;
+        margin-top: 65px;
     }
 
     /* FILMES */
     .caixa-poster {
         grid-template-columns: 1fr;
         padding: 15px;
+        gap: 20px;
+    }
+
+    div.poster {
+        width: 100%;
+        box-sizing: border-box;
     }
 
     div.poster > img {
         width: 100%;
         max-width: 280px;
+        height: 300px;
+    }
+
+    .poster p {
+        font-size: 18px;
     }
 
     /* CURIOSIDADES */
     .curiosidades {
         width: 94%;
+        margin: 25px auto;
         padding: 18px;
     }
 
     .curiosidades h1 {
-        font-size: 27px;
+        font-size: 26px;
+        margin-bottom: 30px;
     }
 
     .curiosidade {
@@ -136,33 +103,45 @@
         margin-bottom: 35px;
     }
 
+    .curiosidade .texto {
+        width: 100%;
+    }
+
     .curiosidade .texto h2 {
-        font-size: 21px;
+        font-size: 20px;
     }
 
     .curiosidade .texto p {
         font-size: 15px;
+        text-indent: 15px;
     }
 
     .curiosidade img,
     .curiosidade video {
         width: 100%;
-        height: 220px;
+        height: 210px;
     }
 
     /* LOJA */
     .loja {
         width: 95%;
-        padding: 15px;
+        padding: 15px 5px;
+        margin: 25px auto;
     }
 
     .produtos {
         grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .produto img {
+        height: 220px;
     }
 
     /* LOGIN */
     .login {
-        padding: 25px 15px;
+        min-height: auto;
+        padding: 35px 15px;
     }
 
     .caixa-login {
@@ -171,14 +150,31 @@
         padding: 25px;
     }
 
+    .titulo-login h1 {
+        font-size: 30px;
+    }
+
+    .titulo-login h2 {
+        font-size: 16px;
+    }
+
     /* CADASTRO */
-    .caixa-cadastro {
-        width: 100%;
-        max-width: 450px;
-        padding: 20px;
+    .cadastro {
+        padding: 15px;
+    }
+
+    .titulo-cadastro {
+        margin-top: 20px;
     }
 
     .titulo-cadastro h1 {
         font-size: 30px;
+    }
+
+    .caixa-cadastro {
+        width: 100%;
+        max-width: 450px;
+        padding: 20px;
+        margin: 15px auto;
     }
 }
